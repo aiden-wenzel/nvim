@@ -2,9 +2,10 @@
 
 return {
 	'nvim-treesitter/nvim-treesitter',
+	lazy = false,
+	build = ':TSUpdate',
 	config = function()
-		require("nvim-treesitter.configs").setup({
-			ensure_installed = {
+		require("nvim-treesitter").install({
 				"vim",
 				"vimdoc",
 				"lua",
@@ -15,13 +16,6 @@ return {
 				"css",
 				"javascript",
 				"typescript",
-				"verilog"
-			},
-			ignore_install = { "latex" },
-			highlight = {
-				enable = true,
-				disable = {"latex"},
-			}
 		})
 	end
 }
