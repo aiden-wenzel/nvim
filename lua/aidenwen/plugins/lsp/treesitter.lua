@@ -12,6 +12,7 @@ return {
 				"c",
 				"cpp",
 				"python",
+				"julia",
 				"html",
 				"css",
 				"javascript",
